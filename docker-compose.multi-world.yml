@@ -56,6 +56,8 @@ services:
       - mangosd_one_etc:/opt/cmangos/etc
       - "/etc/localtime:/etc/localtime:ro"
       - "./extracted-data:/opt/cmangos-data:ro"
+    tty: true
+    stdin_open: true
     healthcheck:
       test: [ "CMD", "check-port", "8085" ]
       interval: 15s
@@ -85,6 +87,8 @@ services:
       - mangosd_two_etc:/opt/cmangos/etc
       - "/etc/localtime:/etc/localtime:ro"
       - "./extracted-data:/opt/cmangos-data:ro"
+    tty: true
+    stdin_open: true
     healthcheck:
       test: [ "CMD", "check-port", "8085" ]
       interval: 15s
