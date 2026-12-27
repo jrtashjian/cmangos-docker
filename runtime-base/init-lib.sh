@@ -132,7 +132,7 @@ sql_check_db() {
 
 # copy_configs "input_path" "output_path"
 copy_configs() {
-    find $1 -type f -path '*.dist' -exec bash -c 'FILE=$(basename ${0}); cp '$1'$FILE '$2'${FILE//.dist/}' {} \;
+    find $1 -type f -path '*.dist' -exec bash -c 'FILE=$(basename ${0}); cp -n '$1'$FILE '$2'${FILE//.dist/}' {} \;
 }
 
 # update_config "env_prefix" "config_file_path"
